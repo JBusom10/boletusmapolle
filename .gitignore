@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+cache_clima*.csv
+.cache.sqlite
+.env
